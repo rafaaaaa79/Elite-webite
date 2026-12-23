@@ -40,9 +40,10 @@ button{
 <h1>ELITE CASINO</h1>
 <p>Welcome to the Elite experience</p>
 
+
 <div id="login">
 <h3>LOGIN</h3>
-<form onsubmit="event.preventDefault();alert('Demo login only. Connect an authorized authentication service to continue.')">
+<form onsubmit="event.preventDefault(); window.location.href='dashboard.html';">
 <input type="email" placeholder="Email address" required>
 <input type="password" placeholder="Password" required>
 <button type="submit">LOGIN</button>
@@ -52,7 +53,7 @@ button{
 
 <div id="register" class="hidden">
 <h3>CREATE ACCOUNT</h3>
-<form onsubmit="event.preventDefault();alert('Registration preview only. No account has been created.')">
+<form onsubmit="event.preventDefault(); alert('Account registration is not connected yet.');">
 <input type="text" placeholder="Full name" required>
 <input type="email" placeholder="Email address" required>
 <input type="password" placeholder="Create password" required>
@@ -61,16 +62,3 @@ button{
 <div class="switch">Already registered? <a onclick="showLogin()">Login</a></div>
 </div>
 </div>
-
-<script>
-function showRegister(){
-document.getElementById('login').classList.add('hidden');
-document.getElementById('register').classList.remove('hidden');
-}
-function showLogin(){
-document.getElementById('register').classList.add('hidden');
-document.getElementById('login').classList.remove('hidden');
-}
-</script>
-</body>
-</html>
