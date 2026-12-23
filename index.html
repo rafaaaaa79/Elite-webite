@@ -1,1 +1,88 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ELITE | Premium Entertainment</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#090a0d;color:#fff;font-family:Arial,sans-serif}
+header{height:80px;padding:0 7%;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #302a20}
+.logo{font-size:29px;font-weight:900;letter-spacing:5px;color:#d9b66e}
+nav a{color:#ddd;text-decoration:none;margin-left:25px;font-size:14px}
+nav a:hover{color:#d9b66e}
+.hero{text-align:center;padding:110px 20px 100px;background:radial-gradient(ellipse at center,#292116 0%,#11100e 45%,#090a0d 80%)}
+.hero small{color:#d9b66e;letter-spacing:5px}
+.hero h1{font-size:65px;margin:20px 0;color:#e4c47d;letter-spacing:7px}
+.hero p{color:#aaa;font-size:16px;margin-bottom:32px}
+.btn{background:#d9b66e;color:#111;border:0;padding:14px 32px;font-weight:bold;border-radius:4px;cursor:pointer}
+.btn:hover{background:#f1d99e}
+.container{padding:65px 7%}
+.section-title{text-align:center;color:#dfbd77;font-size:27px;margin-bottom:35px;letter-spacing:3px}
+.games{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:22px}
+.game{background:linear-gradient(145deg,#202027,#111116);border:1px solid #393126;border-radius:10px;text-align:center;padding:35px 15px;transition:.2s}
+.game:hover{border-color:#d9b66e;transform:translateY(-4px)}
+.game .emoji{font-size:45px}
+.game h3{margin:17px 0 10px;color:#e4c47d}
+.game p{font-size:13px;color:#999;margin-bottom:20px}
+.about{text-align:center;color:#999;line-height:1.8;max-width:700px;margin:auto}
+footer{border-top:1px solid #302a20;text-align:center;padding:30px;color:#888;font-size:13px}
+@media(max-width:600px){
+header{padding:0 5%}nav a{margin-left:10px;font-size:12px}
+.hero h1{font-size:39px;letter-spacing:3px}
+.hero{padding:85px 15px}
+.container{padding:45px 5%}
+}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">ELITE</div>
+<nav>
+<a href="#home">Home</a>
+<a href="#games">Games</a>
+<a href="#about">About</a>
+</nav>
+</header>
+
+<section class="hero" id="home">
+<small>WELCOME TO THE WORLD OF ELITE</small>
+<h1>PLAY IN STYLE</h1>
+<p>A premium entertainment experience.</p>
+<button class="btn" onclick="document.getElementById('games').scrollIntoView({behavior:'smooth'})">EXPLORE NOW</button>
+</section>
+
+<section class="container" id="games">
+<h2 class="section-title">EXPLORE OUR GAMES</h2>
+<div class="games">
+<div class="game">
+<div class="emoji">🎰</div>
+<h3>Slots</h3>
+<p>Explore the collection.</p>
+<button class="btn" onclick="alert('Game collection coming soon!')">EXPLORE</button>
+</div>
+<div class="game">
+<div class="emoji">🎲</div>
+<h3>Dice</h3>
+<p>Explore the collection.</p>
+<button class="btn" onclick="alert('Game collection coming soon!')">EXPLORE</button>
+</div>
+<div class="game">
+<div class="emoji">🃏</div>
+<h3>Card Games</h3>
+<p>Explore the collection.</p>
+<button class="btn" onclick="alert('Game collection coming soon!')">EXPLORE</button>
+</div>
+</div>
+</section>
+
+<section class="container" id="about">
+<h2 class="section-title">ABOUT ELITE</h2>
+<p class="about">Welcome to ELITE. Discover a stylish entertainment destination with a premium design and a collection of interactive experiences.</p>
+</section>
+
+<footer>© 2026 ELITE. All rights reserved.</footer>
+</body>
+</html>
+
