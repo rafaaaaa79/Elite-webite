@@ -4,72 +4,281 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090909">
 <title>ELITE CASINO | Dashboard</title>
+
 <style>
-*{box-sizing:border-box}
-body{margin:0;background:#090909;color:#fff;font-family:Arial}
-header{height:75px;padding:0 6%;background:#151515;border-bottom:1px solid #765b2b;display:flex;align-items:center;justify-content:space-between}
-.logo{font-size:22px;font-weight:bold;letter-spacing:3px;color:#d8ad55}
-.logout{color:#d8ad55;text-decoration:none}
-main{max-width:1100px;margin:auto;padding:30px 20px}
-.welcome{margin-bottom:25px}
-h2{color:#d8ad55}
-.profile{background:#171717;border:1px solid #554326;border-radius:12px;padding:25px;display:flex;align-items:center;gap:20px;margin-bottom:25px}
-.avatar{width:65px;height:65px;border-radius:50%;background:#d8ad55;color:#111;display:grid;place-items:center;font-size:25px;font-weight:bold}
-.profile p{color:#aaa}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px;margin:25px 0}
-.card{background:#171717;border:1px solid #40321f;border-radius:10px;padding:23px}
-.card p{color:#999}
-.menu{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:15px}
-.item{background:#171717;border:1px solid #40321f;border-radius:10px;padding:25px;text-align:center}
-.item span{display:block;font-size:30px;margin-bottom:12px}
-footer{text-align:center;color:#777;padding:30px}
+*{box-sizing:border-box;margin:0;padding:0}
+
+body{
+  background:#090909;
+  color:#fff;
+  font-family:Arial,sans-serif;
+}
+
+header{
+  min-height:72px;
+  padding:0 6%;
+  background:#151515;
+  border-bottom:1px solid #765b2b;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+
+.logo{
+  font-size:22px;
+  font-weight:bold;
+  letter-spacing:3px;
+  color:#d8ad55;
+  text-decoration:none;
+}
+
+.logout{
+  color:#d8ad55;
+  text-decoration:none;
+  font-size:13px;
+}
+
+main{
+  max-width:1100px;
+  margin:auto;
+  padding:35px 20px;
+}
+
+.welcome{
+  margin-bottom:28px;
+}
+
+h2{
+  color:#d8ad55;
+  font-size:21px;
+  letter-spacing:1px;
+}
+
+.welcome p{
+  color:#999;
+  margin-top:9px;
+  font-size:14px;
+}
+
+.profile{
+  background:linear-gradient(135deg,#242016,#151515);
+  border:1px solid #554326;
+  border-radius:12px;
+  padding:25px;
+  display:flex;
+  align-items:center;
+  gap:20px;
+  margin-bottom:35px;
+}
+
+.avatar{
+  width:65px;
+  height:65px;
+  flex-shrink:0;
+  border-radius:50%;
+  background:linear-gradient(135deg,#e7c779,#b78b3d);
+  color:#111;
+  display:grid;
+  place-items:center;
+  font-size:25px;
+  font-weight:bold;
+}
+
+.profile h3{
+  color:#e2bb6d;
+  margin-bottom:7px;
+}
+
+.profile p{
+  color:#999;
+  font-size:13px;
+}
+
+.cards{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:16px;
+  margin:22px 0 38px;
+}
+
+.card{
+  background:#171717;
+  border:1px solid #40321f;
+  border-radius:10px;
+  padding:24px;
+}
+
+.card p{
+  color:#999;
+  font-size:12px;
+  letter-spacing:1px;
+}
+
+.card h3{
+  color:#e2bb6d;
+  margin-top:13px;
+  font-size:20px;
+}
+
+.menu{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:16px;
+  margin-top:22px;
+}
+
+.item{
+  background:#171717;
+  border:1px solid #40321f;
+  border-radius:10px;
+  padding:27px 15px;
+  text-align:center;
+  color:#d8ad55;
+  text-decoration:none;
+  transition:.3s;
+}
+
+.item:hover{
+  border-color:#d8ad55;
+  transform:translateY(-4px);
+  background:#201b13;
+}
+
+.item span{
+  display:block;
+  font-size:32px;
+  margin-bottom:12px;
+}
+
+.item h3{
+  font-size:14px;
+}
+
+footer{
+  text-align:center;
+  color:#777;
+  padding:30px;
+  border-top:1px solid #292015;
+  font-size:12px;
+}
+
+@media(max-width:700px){
+  header{
+    padding:0 17px;
+  }
+
+  .logo{
+    font-size:18px;
+    letter-spacing:2px;
+  }
+
+  main{
+    padding:28px 15px;
+  }
+
+  .cards{
+    grid-template-columns:1fr;
+    gap:12px;
+  }
+
+  .menu{
+    grid-template-columns:repeat(2,1fr);
+    gap:12px;
+  }
+
+  .profile{
+    padding:19px;
+  }
+
+  .item{
+    padding:23px 10px;
+  }
+}
+
+@media(max-width:350px){
+  .menu{
+    grid-template-columns:1fr;
+  }
+}
 </style>
 </head>
+
 <body>
+
 <header>
-<div class="logo">ELITE CASINO</div>
-<a class="logout" href="login.html">LOG OUT</a>
+  <a href="index.html" class="logo">ELITE CASINO</a>
+  <a class="logout" href="login.html">LOG OUT</a>
 </header>
+
 <main>
+
 <div class="welcome">
-<h2>WELCOME TO ELITE</h2>
-<p>Your personal account dashboard</p>
+  <h2>WELCOME TO ELITE</h2>
+  <p>Your personal account dashboard</p>
 </div>
 
 <div class="profile">
-<div class="avatar">E</div>
-<div>
-<h3>Elite Member</h3>
-<p>Member account</p>
-</div>
+  <div class="avatar">E</div>
+  <div>
+    <h3>ELITE MEMBER</h3>
+    <p>Member account</p>
+  </div>
 </div>
 
 <h2>ACCOUNT OVERVIEW</h2>
+
 <div class="cards">
-<div class="card">
-<p>ACCOUNT STATUS</p>
-<h3>Active</h3>
-</div>
-<div class="card">
-<p>MEMBER LEVEL</p>
-<h3>Standard</h3>
-</div>
-<div class="card">
-<p>ACCOUNT ID</p>
-<h3>EL-00001</h3>
-</div>
+
+  <div class="card">
+    <p>ACCOUNT STATUS</p>
+    <h3>Active</h3>
+  </div>
+
+  <div class="card">
+    <p>MEMBER LEVEL</p>
+    <h3>Standard</h3>
+  </div>
+
+  <div class="card">
+    <p>ACCOUNT ID</p>
+    <h3>EL-00001</h3>
+  </div>
+
 </div>
 
 <h2>QUICK ACCESS</h2>
+
 <div class="menu">
-<div class="item"><span>👤</span>My Profile</div>
-<div class="item"><span>🎮</span>Games Lobby</div>
-<div class="item"><span>📋</span>History</div>
-<div class="item"><span>⚙️</span>Settings</div>
+
+  <a class="item" href="profile.html">
+    <span>👤</span>
+    <h3>MY PROFILE</h3>
+  </a>
+
+  <a class="item" href="games.html">
+    <span>🎮</span>
+    <h3>GAMES LOBBY</h3>
+  </a>
+
+  <a class="item" href="history.html">
+    <span>📋</span>
+    <h3>HISTORY</h3>
+  </a>
+
+  <a class="item" href="settings.html">
+    <span>⚙️</span>
+    <h3>SETTINGS</h3>
+  </a>
+
 </div>
+
 </main>
-<footer>© 2026 ELITE CASINO</footer>
+
+<footer>
+© 2026 ELITE CASINO. All rights reserved.
+</footer>
+
 </body>
 </html>
-
