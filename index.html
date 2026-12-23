@@ -1,64 +1,355 @@
 
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090909">
 <title>ELITE CASINO</title>
+
 <style>
-*{box-sizing:border-box;margin:0;padding:0}
-body{background:#090909;color:white;font-family:Arial,sans-serif}
-header{height:75px;padding:0 7%;display:flex;align-items:center;justify-content:space-between;background:#111;border-bottom:1px solid #49391f}
-.logo{font-size:23px;font-weight:bold;letter-spacing:3px;color:#d8ad55}
-nav{display:flex;gap:22px;align-items:center}
-nav a{color:#ddd;text-decoration:none;font-size:14px}
-.btn{background:#d8ad55;color:#090909!important;padding:12px 22px;border-radius:5px;font-weight:bold}
-.hero{text-align:center;padding:120px 20px;background:radial-gradient(ellipse at center,#382b18,#090909 70%)}
-.hero h1{font-size:clamp(40px,8vw,75px);letter-spacing:6px;color:#e2bb6d}
-.hero p{color:#aaa;margin:22px 0 35px}
-.section{max-width:1100px;margin:auto;padding:55px 20px}
-.section h2{text-align:center;color:#d8ad55;margin-bottom:30px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:18px}
-.card{background:#171717;border:1px solid #40321f;border-radius:10px;padding:35px 15px;text-align:center}
-.card span{font-size:42px;display:block;margin-bottom:15px}
-.card h3{color:#d8ad55}
-.card p{color:#999;font-size:13px;margin-top:10px}
-footer{text-align:center;border-top:1px solid #292015;padding:30px;color:#777}
-@media(max-width:550px){
-header{padding:0 15px}
-.logo{font-size:17px}
-nav{gap:12px}
-nav a{font-size:12px}
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #090909;
+  color: #fff;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  min-height: 75px;
+  padding: 0 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #111;
+  border-bottom: 1px solid #49391f;
+  position: relative;
+  z-index: 10;
+}
+
+.logo {
+  color: #d8ad55;
+  font-size: 24px;
+  font-weight: bold;
+  letter-spacing: 3px;
+  text-decoration: none;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+nav a {
+  color: #ddd;
+  text-decoration: none;
+  font-size: 13px;
+  letter-spacing: 1px;
+  transition: .3s;
+}
+
+nav a:hover {
+  color: #e2bb6d;
+}
+
+.btn {
+  background: linear-gradient(135deg,#e7c779,#b78b3d);
+  color: #090909 !important;
+  padding: 12px 22px;
+  border-radius: 5px;
+  font-weight: bold;
+  display: inline-block;
+  text-decoration: none;
+}
+
+.menu-btn {
+  display: none;
+  background: none;
+  border: 1px solid #8d6c36;
+  color: #e2bb6d;
+  padding: 8px 12px;
+  font-size: 22px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.hero {
+  min-height: 490px;
+  padding: 120px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background: radial-gradient(ellipse at center,#382b18,#090909 70%);
+}
+
+.hero h1 {
+  font-size: clamp(38px,8vw,76px);
+  letter-spacing: 7px;
+  color: #e2bb6d;
+}
+
+.hero p {
+  color: #aaa;
+  margin: 22px 0 35px;
+  font-size: 16px;
+}
+
+.section {
+  max-width: 1100px;
+  margin: auto;
+  padding: 65px 20px;
+}
+
+.section h2 {
+  text-align: center;
+  color: #d8ad55;
+  margin-bottom: 35px;
+  letter-spacing: 3px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 18px;
+}
+
+.card {
+  background: linear-gradient(145deg,#1c1c1c,#111);
+  border: 1px solid #40321f;
+  border-radius: 10px;
+  padding: 35px 15px;
+  text-align: center;
+  transition: .3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  border-color: #d8ad55;
+}
+
+.card span {
+  font-size: 42px;
+  display: block;
+  margin-bottom: 15px;
+}
+
+.card h3 {
+  color: #d8ad55;
+}
+
+.card p {
+  color: #999;
+  font-size: 13px;
+  margin-top: 10px;
+}
+
+.card a {
+  display: inline-block;
+  margin-top: 20px;
+  color: #e2bb6d;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.about {
+  text-align: center;
+  color: #aaa;
+  line-height: 1.8;
+  max-width: 650px;
+  margin: auto;
+}
+
+footer {
+  text-align: center;
+  border-top: 1px solid #292015;
+  padding: 30px;
+  color: #777;
+  font-size: 12px;
+}
+
+@media(max-width:800px) {
+  .grid {
+    grid-template-columns: repeat(2,1fr);
+  }
+
+  header {
+    padding: 0 20px;
+  }
+}
+
+@media(max-width:600px) {
+  header {
+    min-height: 68px;
+    padding: 0 16px;
+  }
+
+  .logo {
+    font-size: 19px;
+    letter-spacing: 2px;
+  }
+
+  .menu-btn {
+    display: block;
+  }
+
+  nav {
+    display: none;
+    position: absolute;
+    top: 68px;
+    left: 0;
+    right: 0;
+    background: #111;
+    border-bottom: 1px solid #49391f;
+    padding: 20px;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 20px;
+  }
+
+  nav.active {
+    display: flex;
+  }
+
+  nav a {
+    font-size: 14px;
+    padding: 8px 5px;
+  }
+
+  nav .btn {
+    text-align: center;
+  }
+
+  .hero {
+    min-height: 390px;
+    padding: 85px 15px;
+  }
+
+  .hero h1 {
+    font-size: 39px;
+    letter-spacing: 3px;
+  }
+
+  .hero p {
+    font-size: 14px;
+  }
+
+  .section {
+    padding: 45px 15px;
+  }
+
+  .section h2 {
+    font-size: 19px;
+  }
+
+  .grid {
+    gap: 12px;
+  }
+
+  .card {
+    padding: 28px 10px;
+  }
+
+  .card span {
+    font-size: 35px;
+  }
+}
+
+@media(max-width:350px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
 }
 </style>
 </head>
+
 <body>
 
 <header>
-<div class="logo">ELITE CASINO</div>
-<nav>
-<a href="games.html">GAMES</a>
-<a href="login.html" class="btn">LOGIN</a>
-</nav>
+  <a href="index.html" class="logo">ELITE CASINO</a>
+
+  <button class="menu-btn" onclick="toggleMenu()" aria-label="Toggle navigation">
+    ☰
+  </button>
+
+  <nav id="navigation">
+    <a href="index.html">HOME</a>
+    <a href="games.html">GAMES</a>
+    <a href="dashboard.html">DASHBOARD</a>
+    <a href="profile.html">ACCOUNT</a>
+    <a href="login.html" class="btn">LOGIN</a>
+  </nav>
 </header>
 
 <section class="hero">
-<h1>ELITE CASINO</h1>
-<p>A premium entertainment experience.</p>
-<a href="games.html" class="btn">EXPLORE GAMES</a>
+  <h1>ELITE CASINO</h1>
+  <p>A premium entertainment experience.</p>
+  <a href="games.html" class="btn">EXPLORE GAMES</a>
 </section>
 
 <section class="section">
-<h2>EXPLORE COLLECTION</h2>
-<div class="grid">
-<div class="card"><span>🎰</span><h3>Slots</h3><p>Explore the collection</p></div>
-<div class="card"><span>🎡</span><h3>Roulette</h3><p>Explore the collection</p></div>
-<div class="card"><span>🃏</span><h3>Cards</h3><p>Explore the collection</p></div>
-<div class="card"><span>🎲</span><h3>Dice</h3><p>Explore the collection</p></div>
-</div>
+  <h2>EXPLORE COLLECTION</h2>
+
+  <div class="grid">
+
+    <div class="card">
+      <span>🎰</span>
+      <h3>Slots</h3>
+      <p>Explore the collection</p>
+      <a href="games.html">EXPLORE →</a>
+    </div>
+
+    <div class="card">
+      <span>🎡</span>
+      <h3>Roulette</h3>
+      <p>Explore the collection</p>
+      <a href="games.html">EXPLORE →</a>
+    </div>
+
+    <div class="card">
+      <span>🃏</span>
+      <h3>Cards</h3>
+      <p>Explore the collection</p>
+      <a href="games.html">EXPLORE →</a>
+    </div>
+
+    <div class="card">
+      <span>🎲</span>
+      <h3>Dice</h3>
+      <p>Explore the collection</p>
+      <a href="games.html">EXPLORE →</a>
+    </div>
+
+  </div>
 </section>
 
-<footer>© 2026 ELITE CASINO</footer>
+<section class="section">
+  <h2>ABOUT ELITE</h2>
+  <p class="about">
+    Welcome to ELITE. Discover a stylish entertainment
+    destination with premium design and interactive
+    experiences.
+  </p>
+</section>
+
+<footer>
+  © 2026 ELITE CASINO. All rights reserved.
+</footer>
+
+<script>
+function toggleMenu() {
+  document.getElementById("navigation").classList.toggle("active");
+}
+</script>
 
 </body>
 </html>
