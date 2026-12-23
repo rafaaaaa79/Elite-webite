@@ -3,86 +3,62 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ELITE | Premium Entertainment</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ELITE CASINO</title>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-body{background:#090a0d;color:#fff;font-family:Arial,sans-serif}
-header{height:80px;padding:0 7%;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #302a20}
-.logo{font-size:29px;font-weight:900;letter-spacing:5px;color:#d9b66e}
-nav a{color:#ddd;text-decoration:none;margin-left:25px;font-size:14px}
-nav a:hover{color:#d9b66e}
-.hero{text-align:center;padding:110px 20px 100px;background:radial-gradient(ellipse at center,#292116 0%,#11100e 45%,#090a0d 80%)}
-.hero small{color:#d9b66e;letter-spacing:5px}
-.hero h1{font-size:65px;margin:20px 0;color:#e4c47d;letter-spacing:7px}
-.hero p{color:#aaa;font-size:16px;margin-bottom:32px}
-.btn{background:#d9b66e;color:#111;border:0;padding:14px 32px;font-weight:bold;border-radius:4px;cursor:pointer}
-.btn:hover{background:#f1d99e}
-.container{padding:65px 7%}
-.section-title{text-align:center;color:#dfbd77;font-size:27px;margin-bottom:35px;letter-spacing:3px}
-.games{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:22px}
-.game{background:linear-gradient(145deg,#202027,#111116);border:1px solid #393126;border-radius:10px;text-align:center;padding:35px 15px;transition:.2s}
-.game:hover{border-color:#d9b66e;transform:translateY(-4px)}
-.game .emoji{font-size:45px}
-.game h3{margin:17px 0 10px;color:#e4c47d}
-.game p{font-size:13px;color:#999;margin-bottom:20px}
-.about{text-align:center;color:#999;line-height:1.8;max-width:700px;margin:auto}
-footer{border-top:1px solid #302a20;text-align:center;padding:30px;color:#888;font-size:13px}
-@media(max-width:600px){
-header{padding:0 5%}nav a{margin-left:10px;font-size:12px}
-.hero h1{font-size:39px;letter-spacing:3px}
-.hero{padding:85px 15px}
-.container{padding:45px 5%}
+body{background:#090909;color:white;font-family:Arial,sans-serif}
+header{height:75px;padding:0 7%;display:flex;align-items:center;justify-content:space-between;background:#111;border-bottom:1px solid #49391f}
+.logo{font-size:23px;font-weight:bold;letter-spacing:3px;color:#d8ad55}
+nav{display:flex;gap:22px;align-items:center}
+nav a{color:#ddd;text-decoration:none;font-size:14px}
+.btn{background:#d8ad55;color:#090909!important;padding:12px 22px;border-radius:5px;font-weight:bold}
+.hero{text-align:center;padding:120px 20px;background:radial-gradient(ellipse at center,#382b18,#090909 70%)}
+.hero h1{font-size:clamp(40px,8vw,75px);letter-spacing:6px;color:#e2bb6d}
+.hero p{color:#aaa;margin:22px 0 35px}
+.section{max-width:1100px;margin:auto;padding:55px 20px}
+.section h2{text-align:center;color:#d8ad55;margin-bottom:30px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:18px}
+.card{background:#171717;border:1px solid #40321f;border-radius:10px;padding:35px 15px;text-align:center}
+.card span{font-size:42px;display:block;margin-bottom:15px}
+.card h3{color:#d8ad55}
+.card p{color:#999;font-size:13px;margin-top:10px}
+footer{text-align:center;border-top:1px solid #292015;padding:30px;color:#777}
+@media(max-width:550px){
+header{padding:0 15px}
+.logo{font-size:17px}
+nav{gap:12px}
+nav a{font-size:12px}
 }
 </style>
 </head>
 <body>
+
 <header>
-<div class="logo">ELITE</div>
+<div class="logo">ELITE CASINO</div>
 <nav>
-<a href="#home">Home</a>
-<a href="#games">Games</a>
-<a href="#about">About</a>
+<a href="games.html">GAMES</a>
+<a href="login.html" class="btn">LOGIN</a>
 </nav>
 </header>
 
-<section class="hero" id="home">
-<small>WELCOME TO THE WORLD OF ELITE</small>
-<h1>PLAY IN STYLE</h1>
+<section class="hero">
+<h1>ELITE CASINO</h1>
 <p>A premium entertainment experience.</p>
-<button class="btn" onclick="document.getElementById('games').scrollIntoView({behavior:'smooth'})">EXPLORE NOW</button>
+<a href="games.html" class="btn">EXPLORE GAMES</a>
 </section>
 
-<section class="container" id="games">
-<h2 class="section-title">EXPLORE OUR GAMES</h2>
-<div class="games">
-<div class="game">
-<div class="emoji">🎰</div>
-<h3>Slots</h3>
-<p>Explore the collection.</p>
-<button class="btn" onclick="alert('Game collection coming soon!')">EXPLORE</button>
-</div>
-<div class="game">
-<div class="emoji">🎲</div>
-<h3>Dice</h3>
-<p>Explore the collection.</p>
-<button class="btn" onclick="alert('Game collection coming soon!')">EXPLORE</button>
-</div>
-<div class="game">
-<div class="emoji">🃏</div>
-<h3>Card Games</h3>
-<p>Explore the collection.</p>
-<button class="btn" onclick="alert('Game collection coming soon!')">EXPLORE</button>
-</div>
+<section class="section">
+<h2>EXPLORE COLLECTION</h2>
+<div class="grid">
+<div class="card"><span>🎰</span><h3>Slots</h3><p>Explore the collection</p></div>
+<div class="card"><span>🎡</span><h3>Roulette</h3><p>Explore the collection</p></div>
+<div class="card"><span>🃏</span><h3>Cards</h3><p>Explore the collection</p></div>
+<div class="card"><span>🎲</span><h3>Dice</h3><p>Explore the collection</p></div>
 </div>
 </section>
 
-<section class="container" id="about">
-<h2 class="section-title">ABOUT ELITE</h2>
-<p class="about">Welcome to ELITE. Discover a stylish entertainment destination with a premium design and a collection of interactive experiences.</p>
-</section>
+<footer>© 2026 ELITE CASINO</footer>
 
-<footer>© 2026 ELITE. All rights reserved.</footer>
 </body>
 </html>
-
